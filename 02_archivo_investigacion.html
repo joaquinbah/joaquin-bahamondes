@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>02_archivo_investigacion.knit</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Joaquín Bahamondes</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="01_material_docente.html">Material Docente</a>
+</li>
+<li>
+  <a href="02_archivo_investigacion.html">Archivo de Investigación</a>
+</li>
+<li>
+  <a href="index.html">Supervisión</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li>
+  <a href="mailto:&lt;jbahamondes@ucn.cl&gt;">
+    <span class="fa fa-envelope fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="http://github.com/joaquinbah/">
+    <span class="fa fa-github fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://twitter.com/joaquinbah">
+    <span class="fa fa-twitter fa-lg"></span>
+     
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+
+</div>
+
+
+<style type="text/css">
+h1 {
+  text-align: center;
+  color: black;
+  font-weight: bold;
+}
+</style>
+<div id="archivo-de-investigación" class="section level1">
+<h1>ARCHIVO DE INVESTIGACIÓN</h1>
+<p align="center">
+<strong>Joaquín Bahamondes, Ph.D.<a href="#fn1" class="footnote-ref"
+id="fnref1"><sup>1</sup></a></strong>
+</p>
+<p>Todo el material aquí disponible es abierto. Es decir, está
+disponible para su libre uso. Sin embargo, debe ser citado toda vez que
+se comparta o reproduzca su contenido.</p>
+<p>Cada documento contiene el detalle para su debida referencia.</p>
+<div id="recursos" class="section level2 tabset">
+<h2 class="tabset">Recursos</h2>
+<div id="publiaciones-indexadas" class="section level3">
+<h3>Publiaciones indexadas</h3>
+<p><strong>Peer Reviewed Journal Articles</strong></p>
+<p>Bahamondes, J. (in press). Inequality or dignity? The palliative
+effects of system justification and system fairness domains that weaken
+perceived discrimination in Chilean minoritized groups. <em>Revista de
+Estudios sociales, 00</em>(0), 00-00. <a href="https://doi.org/00-00"
+class="uri">https://doi.org/00-00</a></p>
+<p>Varela, M., Bilali, R., Bahamondes, J., Figueiredo, A., Gerber, M.
+M., &amp; Godfrey, E. (2025). Police fairness, anger, and support for
+violent and non-violent disruptive actions in Chile. <em>Journal of
+Community &amp; Applied Social Psychology, 35</em>, e70185. <a
+href="https://doi.org/10.1002/casp.70185"
+class="uri">https://doi.org/10.1002/casp.70185</a></p>
+<p>Lily, K. J., Kimberley, C., Bertenshaw, Z., Bahamondes, J., Sibley,
+C. G., &amp; Osborne, D. (2025). Rise of the Alt-White? Examining the
+Prevalence of Perceived Racial and Gender Discrimination among White Men
+from 2014 to 2023. <em>British Journal of Social Psychology, 64</em>(4),
+e70010. <a href="https://doi.org/10.1111/bjso.70010"
+class="uri">https://doi.org/10.1111/bjso.70010</a></p>
+<p>Guzmán-González, M., Gómez, F., Garrido-Rojas, L., Rivera, D.,
+Cárcamo, R., Bahamondes, J. &amp; Fernández, A. M. (in press). Exploring
+attachment profiles in emerging adults: Insights from global and
+romantic domains. <em>Journal of Social and Personal Relationships</em>.
+<a href="https://doi.org/10.1177/02654075251369826"
+class="uri">https://doi.org/10.1177/02654075251369826</a></p>
+<p>Guzmán-González, M., Barrientos, J. &amp; Bahamondes, J. (2025).
+Análisis comparativo de la salud mental en personas bisexuales chilenas
+y sus contrapartes gay, lesbiana y heterosexual. <em>Revista Médica de
+Chile, 153</em>(04), 268-278. <a
+href="https://doi.org/10.4067/s0034-98872025000400268"
+class="uri">https://doi.org/10.4067/s0034-98872025000400268</a></p>
+<p>Gerber, M. M., Sáez, L., Bahamondes, J., Figueiredo, A., Moya, C.,
+Rojas, B., Orchard, M. &amp; Tobar, N. (2025). How Do Individuals
+Interact with the Police? Validation of a Scale of Motivational Postures
+Toward the Police in Spanish. <em>Peace &amp; Conflict, 31</em>(3),
+285-298. <a href="https://doi.org/10.1037/pac0000797"
+class="uri">https://doi.org/10.1037/pac0000797</a></p>
+<p>Obregón, F., Bahamondes, J., González, L., Gutiérrez, F., &amp;
+Cárdenas, M. (2025). Jerarquía y autoridad: Motivaciones ideológicas de
+la oposición hacia la afirmación de derechos de inmigrantes
+Latinoamericanos en Chile. <em>International Journal of Social
+Psychology, 40</em>(1), 46-80. <a
+href="https://doi.org/10.1177/02134748241304940"
+class="uri">https://doi.org/10.1177/02134748241304940</a></p>
+<p>Bahamondes, J. &amp; Barrientos, J. (2024). Adaptación y validación
+de la versión en español de la escala de justificación del sistema:
+Evaluación psicométrica en tres muestras chilenas. <em>Revista
+Iberoamericana de Diagnóstico y Evaluación – e Avaliação Psicológica,
+74</em>(4), 109-124. <a href="https://doi.org/10.21865/RIDEP74.4.07"
+class="uri">https://doi.org/10.21865/RIDEP74.4.07</a></p>
+<p>Listado completo de publicaciones en <a
+href="https://scholar.google.com/citations?user=YETb1hIAAAAJ&amp;hl=es&amp;oi=ao">Google
+scholar</a></p>
+<p><strong>Edited Book Chapters</strong></p>
+<p>Osborne, D., &amp; Bahamondes, J. (in press). The political
+psychology of ideology: Examining the palliative effects of ideology in
+the public. In M. Humphrey, D. Laycock &amp; J. Faure (Eds.),
+<em>Routledge Handbook of Ideology Analysis</em> (pp. 000-000).
+Routledge.</p>
+<p>Bahamondes, J. (2023). «La investigación como artesanía»: reflexiones
+sobre el ejercicio de investigar en las Ciencias Sociales. En E.
+Rentería-Pérez, E. García-Sánchez, &amp; S. Malvezzi (Eds.),
+<em>Ejemplos de método en investigaciones sociales. Aplicaciones en
+psicología organizacional y del trabajo y en psicología social</em>
+(Vol. II, pp. 57-73). Universidad del Valle. <a
+href="https://doi.org/10.25100/peu.858.cap4"
+class="uri">https://doi.org/10.25100/peu.858.cap4</a></p>
+<p>Osborne, D., Becker, J. C., Bahamondes, J., &amp; García-Sánchez, E.
+(2022). The Political Psychology of Inequality: Why Rising Rates of
+Inequality Matter for Democracy. In D. Osborne, &amp; C. G. Sibley
+(Eds.), <em>Cambridge Handbook of Political Psychology</em>
+(pp. 363-381). Cambridge, UK: Cambridge University Press. <a
+href="https://doi.org/10.1017/9781108779104.026"
+class="uri">https://doi.org/10.1017/9781108779104.026</a></p>
+<p>Barrientos, J., Bahamondes, J. (2022) Homosexuality Justification and
+Social Distance: A Cross-Cultural Approach from Latin America Using
+World Values Survey Data. In: Chaparro R.A., Prado M.A.M. (eds.)
+<em>Latinx Queer Psychology</em> (pp. 127-139). Springer, Cham. <a
+href="https://doi.org/10.1007/978-3-030-82250-7_8"
+class="uri">https://doi.org/10.1007/978-3-030-82250-7_8</a></p>
+<p>Barrientos, J., Gómez, F., Cárdenas, M., Saiz, J. L., Guzmán, M.,
+Espinoza, R., &amp; Bahamondes, J. (2019). Efectos de la violencia
+homofóbica en el bienestar y calidad de vida de población lesbiana, gay,
+bisexual y transgénero (LGBT). En M. Neves, A. Branfelli, &amp; S. D.
+Cúnico (Eds.), <em>Gênero e violência: repercussões nos processos
+psicossociais e de saúde</em> (pp. 445-476). Porto Alegre, Brasil:
+Editora Universitária da PUCRS.</p>
+<p>Barrientos, J., Cárdenas, M., Guzmán, M., Gómez, F., &amp;
+Bahamondes, J. (2016). Bienestar y Calidad de Vida en población
+lesbiana, gay, bisexual y transgénero (LGBT). In A. Mendiburo, J. C.
+Oyanedel, &amp; D. Páez (Eds.), <em>La felicidad de los chilenos:
+estudios sobre bienestar</em> (Vol. 2, pp. 103-124). Santiago, Chile:
+RIL Editores.</p>
+</div>
+<div id="presentaciones-de-congreso" class="section level3">
+<h3>Presentaciones de congreso</h3>
+<p>Bahamondes, J., Osborne, D., Obregón, F., Ortíz, R., Álvarez, J.,
+Herrán, N. &amp; Ávila, I. (July, 2025). Can lay Representations of
+Society confer palliative benefits? A mixed-methods approach from a
+system justification perspective. 2025 ISPP Annual Conference, Prague,
+Czech Republic.</p>
+<p>Bahamondes, J., Gerber, M. M., Sáez, L., Cárdenas, M., Figueiredo,
+A., &amp; Orchard, M. (July, 2025). Ideologically motivated
+justification and denial of human right violations: A multi-study
+inquiry. 2025 ISPP Annual Conference, Prague, Czech Republic.</p>
+<p>Bahamondes, J., Figueiredo, A., Cárdenas, M. &amp; Arancibia, H.
+(July, 2024). Postcolonial ideology in the Chilean constitutional
+process: Historical negation predicts distrust and opposition to
+constitutional. 2024 ISPP Annual Conference, Santiago, Chile.</p>
+<p>Bahamondes, J., Gerber, M. M., Sáez, L., Cárdenas, M., Figueiredo,
+A., &amp; Orchard, M. (November, 2023). Ideologically motivated
+justification and denial of human right violations: A multi-study
+inquiry. XX Sociedad Científica de Psicología (SCP) Annual Conference,
+Antofagasta, Chile.</p>
+<p>Bahamondes, J., Osborne, D., Sibley, C. G. (November, 2023).
+Hierarchy-enhancing, not (always) system-justifying: A large test of the
+non-linear association between social dominance orientation and system
+justification. X COES International Conference, Santiago, Chile.</p>
+<p>Bahamondes, J., Figueiredo, A., Osborne, D., Sibley, C. G., Cárdenas,
+M., &amp; Arancibia, H. (July, 2022). The identity-debilitating effect
+of system justification in two post-colonial societies: the role of
+historical negation and symbolic exclusion. 2022 ISPP Annual Conference,
+Athens, Greece. <a href="01_files/2022c_ISPP_JBah.pdf">Slides</a></p>
+<p>Bahamondes, J., Guzmán, M., Barrientos, J., Espinoza, R.,
+Garrido-Rojas, L., &amp; Gómez, F. (July, 2021). Perfiles diádicos de
+sexismo: Diferencias en la calidad de la relación en parejas
+heterosexuales chilenas. XXXVIII Congreso Interamericano de Psicología,
+Online.</p>
+<p>Bahamondes, J., Cárdenas, M., &amp; Arancibia, H. (December, 2020).
+Ideologically Motivated Justification and Denial of Human Rights
+Violations in Chile. 8th Postgraduate Symposium on Latin America,
+Auckland, New Zealand.</p>
+<p>Bahamondes, J., Sengupta, N. K., Sibley, C. G., Osborne, D. (July,
+2019). The disadvantaged resolve ideological dissonance by justifying
+the system: Using latent transition analysis to examine the palliative
+benefits of ideological consonance over time. 2019 ISPP Annual
+Conference, Lisbon, Portugal.</p>
+<p>Bahamondes, J., Bulbulia, J., Sibley, C. G., Osborne, D. (December,
+2018). The interactive effects of believing in God and a Spirit on RWA
+and SDO through Openness to Experience. Pacific Meeting on the
+Psychology of Change Conference, Santiago, Chile.</p>
+<p>Bahamondes, J., Sibley, C. G., Osborne, D. (April, 2018). The
+(partly) relational nature of ideology: the palliative function of
+system justification is motivated by avoidance social goals. Society of
+Australasian Social Psychologists (SASP) 2018 Conference, Wellington,
+New Zealand.</p>
+<p>Bahamondes, J., Sibley, C. G., Osborne, D. (April, 2017). Two studies
+on the palliative function of Ideology among the disadvantaged. Society
+of Australasian Social Psychologists (SASP) 2017 Conference, Melbourne,
+Australia.</p>
+<p>Bahamondes, J., Barrientos, J., &amp; Cárdenas, M. (July, 2015).
+Creencias ideológicas: ¿función paliativa-atenuante o
+moralizadora-punitiva en el bienestar de la población gay y lesbiana?
+XXXV Congreso Interamericano de Psicología. Lima, Peru.</p>
+</div>
+<div id="reportes-en-asesoría" class="section level3">
+<h3>Reportes en asesoría</h3>
+<p>2020, Report for Claim (2805) before the Waitangi Tribunal, New
+Zealand. Commissioned to prepare a report for Ranfurly Chambers law
+firm, on disparities in real estate acquisition between New Zealanders
+of European descent and Māori, titled “Ethnic-based asymmetries in home
+ownership and home loans a comparison between Māori and New Zealand
+Europeans (Pākehā)”, for submission of claim (Wai 2805) before the
+Waitangi Tribunal. <a
+href="01_files/2020_MIFAS-Waitangi_Tribunal_Report.pdf">Documento</a></p>
+<p>2020, Mental &amp; Physical Health Report, Nourish Group, New
+Zealand. Responsible of preparing a report for Nourish Group, a New
+Zealand hospitality company, on employee wellbeing and health.</p>
+</div>
+</div>
+<div id="section" class="section level2">
+<h2></h2>
+</div>
+</div>
+<div class="footnotes footnotes-end-of-document">
+<hr />
+<ol>
+<li id="fn1"><p>Universidad Católica del Norte, <a
+href="mailto:jbahamondes@ucn.cl" class="email">jbahamondes@ucn.cl</a><a
+href="#fnref1" class="footnote-back">↩︎</a></p></li>
+</ol>
+</div>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
