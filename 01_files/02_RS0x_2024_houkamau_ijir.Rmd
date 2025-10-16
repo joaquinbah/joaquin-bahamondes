@@ -1,0 +1,62 @@
+
+```{css, echo=FALSE}
+h1 {
+  text-align: left;
+  color: black;
+  font-weight: bold;
+}
+```
+
+
+# Research Summary  
+## Region-level Pākehā Warmth Towards Māori Enhances Collective Action Intentions: An Extension of the Social Identity Model of Collective Action (SIMCA)  
+<p align="left">
+**Carla Houkamau, Ph.D.^[The University of Auckland, c.houkamau@auckland.ac.nz]**  
+**Joaquín Bahamondes, Ph.D.^[Universidad Católica del Norte, jbahamondes@ucn.cl]**  
+**Danny Osborne, Ph.D.^[The University of Auckland, c.Sibley@auckland.ac.nz]**  
+**Chris G. Sibley, Ph.D.^[The University of Auckland, d.osborne@auckland.ac.nz]**  
+</p>
+
+2024  
+Journal: International Journal of Intercultural Relations  
+https://doi.org/10.1016/j.ijintrel.2023.101918
+
+### Purpose
+
+In this study, we sought to understand how the broader "social climate"—in particular, the regional attitudes of Pākehā (New Zealand Europeans)—affects Māori (the Indigenous people of Aotearoa New Zealand) engagement in collective action. Building on the Social Identity Model of Collective Action (SIMCA), we examined whether regional-level Pākehā warmth toward Māori enhances Māori identity, political efficacy, and willingness to engage in collective action aimed at social change.
+
+Aotearoa New Zealand is often portrayed as a peaceful and egalitarian nation, yet persistent inequities between Māori and Pākehā remain a legacy of colonisation. While Māori collective action has historically played a pivotal role in advancing political rights and cultural recognition, little is known about how supportive or hostile intergroup climates influence Māori motivation for activism. We therefore extended the SIMCA framework by situating it within this intercultural context, asking whether a regional atmosphere of warmth from the dominant group could serve as a facilitator—rather than a barrier—to Indigenous collective action.
+
+### Method
+
+To test this question, we combined two large national datasets. At the individual level, we analysed responses from 5,662 Māori participants in the Māori Identity and Financial Attitudes Study (MIFAS). At the contextual level, we used data from 37,233 Pākehā participants in the New Zealand Attitudes and Values Study (NZAVS) to estimate region-level warmth toward Māori across 257 electoral wards (a regional geographical delimitation).
+
+Pākehā warmth towards Māori was assessed with a 1–7 “feeling thermometer,” where higher values indicated greater warmth toward Māori. Māori participants completed measures of Māori identity (positive evaluation of one’s group), political efficacy (belief in the ability to influence political outcomes), and collective action intentions (e.g., willingness to vote or protest for Māori rights). We included both individual covariates (age, gender, political orientation) and regional ones (proportion of Māori in the population).
+
+Because participants were nested within wards, we employed multilevel modeling to estimate relationships across both levels of analysis, followed by multilevel mediation to test indirect pathways.
+
+### Results
+
+Across New Zealand, Pākehā warmth toward Māori was generally high but varied substantially by region, ranging from 4.0 to 6.5 on the 7-point scale. Warmth was strongest in regions with large Māori populations—such as Northland, Bay of Plenty, and Gisborne—and lowest in historically contentious areas marked by past land occupations or police raids, such as Te Urewera, Raglan, and Whanganui.
+
+At the individual level, Māori women, older adults, and those identifying as more politically liberal or living in regions with a higher Māori presence expressed stronger intentions to engage in collective action. When we examined our main hypothesis, region-level Pākehā warmth did not directly predict Māori collective action intentions or Māori identity. However, it did predict higher political efficacy among Māori, which in turn fully mediated the relationship between regional warmth and collective action.
+
+
+  
+***
+  
+![Figure 1. Multilevel mediation model of region-level Pākehā warmth towards Māori on collective action via group membership evaluation and political efficacy.](2024_Houkamau_fig01.png)   
+  
+***
+  
+In other words, Māori living in regions where Pākehā expressed greater warmth felt more capable of influencing political processes—and this enhanced sense of efficacy translated into stronger collective action intentions.
+
+### Conclusions
+
+This study highlights the importance of the sociopolitical environment in shaping the psychological conditions for Indigenous activism. While individual identity and efficacy remain key drivers of collective action, they are profoundly influenced by the emotional climate created by the dominant group.
+
+Our findings indicate that Pākehā warmth toward Māori operates as a contextual facilitator of political efficacy, which, in turn, promotes collective action. At the same time, regional patterns reveal how historical memory and local intergroup relations continue to shape both empathy and resistance.
+
+In practical terms, our results suggest that fostering positive intergroup relations—through education, shared governance, and public recognition of Māori culture—can help sustain Māori political empowerment. However, genuine social progress requires moving beyond symbolic warmth toward structural equity and enduring partnership under Te Tiriti o Waitangi (the Treaty of Waitangi).
+
+By extending SIMCA into a multilevel framework, we demonstrate that collective action is not merely an individual psychological process but also a reflection of the wider moral atmosphere in which Indigenous peoples strive for justice.

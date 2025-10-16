@@ -1,0 +1,89 @@
+
+```{css, echo=FALSE}
+h1 {
+  text-align: left;
+  color: black;
+  font-weight: bold;
+}
+```
+
+
+# Research Summary  
+## Adaptation and Validation of the Spanish Version of the System Justification Scale: A Psychometric Assessment in Three Chilean Samples  
+<p align="left">
+**Joaquín Bahamondes, Ph.D.^[Universidad Católica del Norte, jbahamondes@ucn.cl]**  
+**Jaime Barrientos, Ph.D.^[Universidad Alberto Hurtado, jbarrientos@uahurtado.cl]**  
+</p>
+
+2024  
+Journal: Revista Iberoamericana de Diagnóstico y Evaluación Psicológica  
+https://doi.org/10.21865/RIDEP74.4.07
+
+### Purpose
+
+The tendency to perceive existing social arrangements as fair and legitimate—the core premise of System Justification Theory (SJT)—has been studied across cultures, but few instruments assessing this construct have been validated in Spanish-speaking populations. To address this gap, we conducted three studies aimed at adapting and validating the General System Justification Scale (GSJ; Kay & Jost, 2003) in the Chilean context. Our objectives were to (a) examine the factorial structure, (b) test measurement invariance by sex and ethnic group, and (c) assess convergent and discriminant validity with related constructs such as institutional trust, nationalism, patriotism, and national identification.
+
+### Method
+
+Across three independent samples (total N = 2,288), we conducted confirmatory factor analyses (CFA), reliability tests, and invariance analyses.
+
+Study 1 (2014): 465 gay men and lesbian women from four Chilean cities (Santiago, Valparaíso, Antofagasta, and Concepción).
+
+Study 2 (2022): 1,046 adults from a nationally distributed online panel, stratified by sex, age, socioeconomic level, and ethnicity (31% identified as Mapuche).
+
+Study 3 (2024): 777 Chilean residents, replicating Study 2 with independent data.
+
+We used the eight-item General System Justification Scale translated and culturally adapted to Chilean Spanish following international guidelines (Muñiz et al., 2013). Participants rated their agreement on 6- or 7-point Likert scales. Analyses were performed in R using the lavaan and semTools packages. Model fit was evaluated through χ², CFI, RMSEA, and SRMR indices. We also examined measurement invariance (configural, metric, and scalar) by sex and ethnicity using progressively restrictive models.
+
+**Table 1. List of translated items.**  
+
+|code|	Adapted item |
+|:-----|:--------------|
+|Sj01	| “En general, creo que la sociedad en que vivo es justa”|
+|Sj02	| “En términos generales, el sistema político chileno opera como debería”|
+|Sj03r| “La sociedad chilena necesita ser reestructurada de forma radical”|
+|Sj04	| “Chile es el mejor país del mundo para vivir”|
+|Sj05	| “La mayoría de las políticas públicas se orientan hacia el bien mayor de la sociedad”|
+|Sj06	| “En esta sociedad todos tienen alguna oportunidad para acceder a riqueza y felicidad”|
+|Sj07r| “Nuestra sociedad se está volviendo peor cada año”|
+|Sj08	| Esta sociedad está organizada de tal modo que la gente usualmente consigue lo que merece|  
+
+Note: r indicates reverse-coded item.
+
+
+For convergent and discriminant validity, Studies 2 and 3 included measures of institutional trust, patriotism, nationalism, national identification, and political orientation.
+
+### Results
+
+Across all three studies, the unidimensional structure of the GSJ demonstrated satisfactory fit to the data. Internal consistency was acceptable, with α and ω ranging from .70 to .76 for the full scale. However, both reverse-worded items (3 and 7) consistently showed low item–total correlations and weak factor loadings, indicating poor performance. When these two items were removed, reliability improved substantially (α = .78–.79; ω = .78–.79), and model fit indices reached optimal levels (CFI ≥ .98; RMSEA ≤ .06).
+
+***
+  
+![Figure 1. Confirmatory Factorial model of the GSJ scale across the three studies .](2024_bahamondes_fig01.png){width=50%}   
+  
+***
+
+Tests of measurement invariance revealed that the six-item version of the scale was metric and scalar invariant across sex (men vs. women) and ethnicity (Mapuche vs. non-Indigenous participants). These results support the validity of group comparisons within the Chilean context.
+
+***
+  
+![Table 2. Measurement invariance results across studies.](2024_bahamondes_fig00.png){width=90%}   
+  
+***
+
+Regarding external validity, CFAs comparing nested models showed that the GSJ formed a distinct factor from institutional trust, nationalism, patriotism, and national identification, although moderate correlations were observed in theoretically consistent directions. Participants scoring higher on system justification tended to express stronger national pride, greater confidence in institutions, and more right-leaning political orientations (r ≈ .20–.25). This pattern confirms that the GSJ captures a concept related to, but empirically distinct from, these constructs.
+
+***
+  
+![Figure 2. Confirmatory model of convergent constructs, Study 2.](2024_bahamondes_fig02.png){width=90%}   
+  
+![Figure 3. Confirmatory model of convergent constructs, Study 3.](2024_bahamondes_fig03.png){width=90%}   
+  
+***
+
+
+### Conclusions
+
+We provide the first validation of the General System Justification Scale in Spanish, confirming its psychometric adequacy in the Chilean context. The six-item unidimensional version demonstrates satisfactory internal consistency, factorial validity, and measurement invariance by sex and ethnicity, as well as robust associations with theoretically related constructs.
+
+Our findings suggest that the GSJ is a reliable instrument for assessing the general tendency to legitimize the social system among Spanish-speaking populations. This adaptation advances research on ideology, legitimacy, and social cohesion in Latin America, offering a foundational tool for future cross-cultural comparisons of system justification.

@@ -1,0 +1,57 @@
+
+```{css, echo=FALSE}
+h1 {
+  text-align: left;
+  color: black;
+  font-weight: bold;
+}
+```
+
+
+# Research Summary  
+## System Justification or Social Dominance? A Multilevel Test of the Ideological Motivators of Perceived Discrimination  
+<p align="left">
+**Joaquín Bahamondes, Ph.D.^[Universidad Católica del Norte, jbahamondes@ucn.cl]**  
+**Chris G. Sibley, Ph.D.^[The University of Auckland]**  
+**Danny Osborne, Ph.D.^[The University of Auckland]**  
+</p>
+
+2022  
+Journal: Personality and Social Psychology Bulletin  
+https://www.doi.org/10.1177/01461672211036020
+
+### Purpose
+
+This study sought to explain why people belonging to groups of different social status—namely, ethnic majorities versus minorities—differ in how they perceive discrimination. We explored the ideological motives that shape these perceptions by integrating two major frameworks in social and political psychology: System Justification Theory (SJT) and Social Dominance Theory (SDT).
+
+System Justification Theory posits that individuals are motivated to see existing social arrangements as fair and legitimate, as this belief satisfies needs for stability and meaning. Social Dominance Theory, on the other hand, argues that some individuals hold a generalized preference for unequal social arrangements and group-based dominance.
+
+The central aim of the paper was to determine whether perceptions of discrimination—and particularly “reverse discrimination” among the privileged—are driven by different ideological motives depending on one’s social status, and contextual cues of intergroup "threat". We hypothesized that, among high-status groups, social dominance orientation (SDO) would fuel perceptions of ethnic victimization, especially among those living in areas with higher rates of ethnic minority residents, whereas among low-status groups, system justification would lead individuals to downplay or minimize discrimination.
+
+### Method
+
+The research drew on data from the New Zealand Attitudes and Values Study (NZAVS), a large, nationally representative longitudinal survey. Analyses were based on the tenth wave of data collection, including 34,287 adults: 29,169 New Zealand Europeans (the ethnic majority) and 5,118 ethnic minority participants (mainly Māori, Pacific Islander, and Asian respondents).
+
+We employed multilevel modeling (MLM) to account for both individual-level differences and contextual variation across regional communities (“wards”) in which participants lived. Core variables included ethnic system justification (beliefs about the fairness of interethnic relations in New Zealand), social dominance orientation, divided into Group-Based Dominance (SDO-D) and Anti-Egalitarianism (SDO-E), and perceived ethnic-based discrimination, measured with the item “I feel that I am often discriminated against because of my ethnicity.”
+
+Individual-level covariates included gender, age, and education, while regional-level covariates included unemployment rate and the proportion of ethnic minorities in the area, the latter serving as a contextual moderator.
+
+### Results
+
+Among ethnic-majority participants, group-based dominance (SDO-D) showed a strong positive association with perceptions of reverse discrimination: individuals higher in dominance motivation were more likely to feel that their group was being discriminated against. This association was amplified in regions with a larger proportion of ethnic minorities, suggesting that local diversity heightens feelings of intergroup threat among those motivated to preserve hierarchy. In contrast, system justification was unrelated to perceived discrimination once SDO was controlled, and the egalitarianism dimension of SDO (SDO-E) had only weak effects.
+  
+***
+  
+![Figure 1. Map of ethnic composition across New Zealand and estimated conditional slopes of the effect of SDO-D on perceived discrimination among ethnic majority members, contingent on the proportion of minority at the regional (ward) level.  ](figure_1.png)   
+  
+***
+  
+For ethnic-minority participants, a very different pattern emerged. System justification was negatively associated with perceived discrimination, indicating that disadvantaged individuals who view the social system as fair tend to minimize experiences of ethnic bias. Unexpectedly, group-based dominance (SDO-D) was positively related to perceptions of discrimination, possibly reflecting a heightened awareness of group subordination among minorities with a stronger dominance orientation. Meanwhile, anti-egalitarianism (SDO-E) predicted lower perceptions of discrimination, acting similarly to system justification. None of the effects among minorities were moderated by the regional proportion of majority-group members.
+
+### Conclusions
+
+The findings demonstrate clear status-based asymmetries in the ideological motivations underlying perceptions of discrimination. For members of privileged groups, claims of “reverse discrimination” are not rooted in egalitarian concern but rather in dominance-driven motives that reflect intergroup competition and threat. For members of disadvantaged groups, minimizing discrimination appears to serve system-justifying motives, offering a sense of stability, control, and harmony with the dominant group at the psychological cost of downplaying inequality.
+
+Context also plays an amplifying role: the presence of a larger minority population intensifies the sense of victimization among majority-group members high in dominance motivation, consistent with the notion of competitive victimhood. These patterns illustrate how both ideological orientations—though opposite in function—help maintain the social hierarchy: dominance fuels perceived threat and defensiveness among the advantaged, while justification promotes compliance and resignation among the disadvantaged.
+
+By integrating System Justification Theory and Social Dominance Theory within a multilevel analytical framework, the study shows that perceptions of discrimination are not merely reactions to experience but ideologically motivated responses that fulfill distinct psychological and social functions. We conclude that contemporary discourses of “reverse racism” or “white victimization” constitute a new rhetorical form of privilege—one where victimhood becomes the new face of supremacy.
